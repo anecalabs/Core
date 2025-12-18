@@ -7,8 +7,8 @@ import "./FixedAssets.sol";
 
 library baseSVG {
     string constant GEIST = 'style="font-family: Geist" ';
-    string constant DARK_BLUE = "#121B44";
-    string constant STOIC_WHITE = "#DEE4FB";
+    string constant DARK_BLUE = "#668219";
+    string constant STOIC_WHITE = "#DEF0B1";
 
     function _svgProps() internal pure returns (string memory) {
         return string.concat(
