@@ -1,0 +1,17 @@
+{
+  "lib/Solady": {
+    "rev": "362b2efd20f38aea7252b391e5e016633ff79641"
+  },
+  "lib/V2-gov": {
+    "rev": "124e6f8e31b3d8fc9e8cd7f229041ed2fc58310f"
+  },
+  "lib/forge-std": {
+    "rev": "978ac6fadb62f5f0b723c996f64be52eddba6801"
+  },
+  "lib/openzeppelin-contracts": {
+    "rev": "bd325d56b4c62c9c5c1aff048c37c6bb18ac0290"
+  },
+  "lib/protocol-monorepo": {
+    "rev": "1edc4ed3ddafa87d42c1155e870532e2a5a80470"
+  }
+}

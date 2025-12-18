@@ -1,0 +1,6 @@
+forge-std/=lib/forge-std/src/
+@superfluid-finance/=lib/protocol-monorepo/packages/
+openzeppelin/=lib/V2-gov/lib/openzeppelin-contracts/
+@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/
+openzeppelin-contracts/contracts/=lib/openzeppelin-contracts/contracts/
+@openzeppelin/=lib/openzeppelin-contracts/
